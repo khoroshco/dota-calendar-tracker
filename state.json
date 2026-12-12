@@ -1,6 +1,6 @@
 {
   "current_week_event_uid": "dota-week-2026-12-07@tracker",
-  "current_week_minutes": 556,
+  "current_week_minutes": 779,
   "current_week_monday": "2026-12-07",
   "daily": {
     "2026-07-27": 98,
@@ -124,7 +124,8 @@
     "2026-12-07": 156,
     "2026-12-08": 232,
     "2026-12-09": 135,
-    "2026-12-10": 33
+    "2026-12-10": 33,
+    "2026-12-11": 223
   },
   "history": [
     {
@@ -220,6 +221,6 @@
       "week_monday": "2026-11-30"
     }
   ],
-  "last_settle_utc": "2026-12-11T17:24:55Z",
-  "settle_baseline_forever": 421180
+  "last_settle_utc": "2026-12-12T16:17:51Z",
+  "settle_baseline_forever": 421403
 }
